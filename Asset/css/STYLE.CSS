@@ -1,0 +1,124 @@
+/* page acceuil */
+.section{
+    background-image: url('../IMAGES/OIP\ \(2\).webp');
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    height: 80 vh;
+    margin-top: 50px;
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    justify-content: center;
+    
+}
+.IMG{
+    width: 80px;
+}
+.d-block{
+    height: 70vh;
+}
+.barre{
+    height: 100px;
+}
+
+.btn1:hover{
+    transform: scale(1.1);  
+}
+.btn1{
+    transition: 0,6s;
+}
+.p-3:hover{
+    color: black;
+    text-decoration: black;
+}
+.one:hover{
+    transform: scale(1.1);   
+}
+.one{
+    transition: 1s;
+}
+.first{
+    height: 40px;
+    width: 100%;
+}
+.s1{
+    text-decoration: underline;
+}
+
+
+
+
+
+
+
+/* pag  propos */
+.le2{
+    background-image: url(../IMAGES/th\ \(4\).webp);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    height: 50vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+}
+.titre{
+    font-size: 100px;
+}
+.grand{
+    margin-top: 300px;
+}
+.abc{
+    margin-top: 400px;
+}
+/* page contact */
+.bi{
+    width: 1000px;
+}
+
+.ABCDD{
+    margin-top: 400px;
+}
+.two:hover{
+    transform: scale(1.1);
+}
+.two{
+    transition: 1s;
+}
+.btn2:hover{
+    transform: scale(1.1);  
+}
+.btn2{
+    transition: 0,6s;
+}
+.img1:hover{
+    transform: scale(1.1);  
+}
+.img1{
+    transition: 1s;
+}
+.form:hover{
+    transform: scale(1.1);  
+}
+.form{
+    transition: 1s;
+}
+.scroll-text {
+  display: inline-block;
+  animation: scrollUp 20s linear infinite;
+  text-align: center;
+}
+
+@keyframes scrollUp {
+  0% {
+    transform: translateY(100%);
+  }
+  100% {
+    transform: translateY(-100%);
+  }
+}
+.scroll-text:hover {
+  animation-play-state: paused;
+}
